@@ -2,7 +2,7 @@
 and ends with an @, and doesn't have confusing characters in the middle (e.g.
 spaces). Just to avoid confusion.
 
-[Alex] Created an issue for that [here](https://github.com/vecnet/vecnet.openmalaria/issues/1)
+[Alex] Implemented
 
 ***
 
